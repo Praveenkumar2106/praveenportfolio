@@ -13,7 +13,7 @@ h1,h2,h3{font-family:"Bricolage Grotesque",Georgia,serif;margin:0;line-height:.9
 .wrap{max-width:1100px;margin:0 auto;padding:0 1.25rem}
 
 /* Photo background */
-.bg{position:fixed;inset:0;z-index:-2;background:var(--bg) url("images/background.jpg") 47% 30%/cover no-repeat;transform:scale(1.08) translate3d(var(--mx,0px),var(--my,0px),0);will-change:transform}
+.bg{position:fixed;inset:0;z-index:-2;background:var(--bg) url("background.jpg") 47% 30%/cover no-repeat;transform:scale(1.08) translate3d(var(--mx,0px),var(--my,0px),0);will-change:transform}
 .shade{position:fixed;inset:0;z-index:-1;background:linear-gradient(180deg,rgba(8,13,28,.35),rgba(8,13,28,.15) 35%,rgba(8,13,28,.75));opacity:1;pointer-events:none}
 .shade::after{content:"";position:absolute;inset:0;background:var(--bg);opacity:var(--p,0)}
 .bar{position:fixed;left:0;right:0;top:env(safe-area-inset-top,0px);height:3px;background:var(--accent);transform-origin:0 50%;transform:scaleX(var(--s,0));z-index:20}
